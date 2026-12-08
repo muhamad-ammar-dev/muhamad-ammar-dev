@@ -1,7 +1,7 @@
 <h1 align="center"><b>Hi, I'm Muhamad Ammar </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Software+Engineer;Full-Stack+Developer;Python+and+Django+Developer;React+Developer;Active+Learner;Love+to+code+and+architect+systems...%3C3"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Software+Engineer;Full-Stack+Developer;Python+and+Django+Developer;React+Developer;Active+Learner;Love+to+code+and+build+things...%3C3"></a>
 </p>
 
 <br>
@@ -14,11 +14,11 @@
 <br>
 
 - 🎓 **Information Technology Graduate** from Kafr El-Sheikh University
-- 💻 Performance-driven Software Engineer specializing in **Python** and **Django**
-- 🛡️ Passionate about high-concurrency web architectures, Clean Code, and Role-Based Access Control (RBAC)
-- 🚀 Proven track record building production-ready Django ecosystems & enterprise tools
-- ⚓ Completed a technical engineering internship at the **Suez Canal Authority**
-- 🌐 Multilingual: Fluent in Arabic and English (Technical Proficiency), with Intermediate French
+- 💻 Full-stack developer working with **Python**, **Django**, and **React**
+- 🛡️ Interested in clean code, secure authentication, and Role-Based Access Control (RBAC)
+- 🚀 Built full Django applications: e-commerce, inventory, ticketing, and CMS
+- ⚓ Completed a summer internship at the **Suez Canal Authority**
+- 🌐 Languages: Arabic (native), English (fluent), and French (intermediate)
 
 <br><br>
 
@@ -43,7 +43,7 @@
    ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
    ![DRF](https://img.shields.io/badge/Django_REST_Framework-Red?style=for-the-badge&logo=django&logoColor=white)
    ![REST API](https://img.shields.io/badge/RESTful_API_Design-0078D4?style=for-the-badge)
-   ![Architecture](https://img.shields.io/badge/MVC_/_MVT_/_Decoupled-orange?style=for-the-badge)
+   ![Architecture](https://img.shields.io/badge/MVC_/_MVT-orange?style=for-the-badge)
 
 <br>
 
@@ -57,6 +57,7 @@
 
 - **Front-End Design**:
 
+   ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
    ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
    ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
    ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -80,7 +81,7 @@
 
 <br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="35"><b> Professional Highlights</b>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="35"><b> Highlights</b>
 
 <div align="center">
 
@@ -90,28 +91,28 @@ Kafr El-Sheikh University | 2022 - 2026
 - Major: Bachelor of Information Technology  
 - Core Focus: Data Structures, Algorithms, OOP, Database Systems (DBMS), Software Architecture 
 
-### 💼 Engineering Experience
+### 💼 Experience
 **Suez Canal Authority | Intern**  
-- Developed data-driven web components integrated with Oracle Database across localized internal platforms.
-- Refactored frontend rendering algorithms, diminishing UI layout shifts and increasing client-side interaction speed.
+- Worked on web components connected to an Oracle database for internal web platforms.
+- Improved front-end rendering to reduce layout shifts on pages.
 
-### 🏆 Enterprise & Production Projects
-| Project Name | Primary Tech Stack | Key Architectural Milestone |
-|--------------|--------------------|-----------------------------|
-| Django Full-Stack E-Commerce Platform | Django, Python, PostgreSQL, PayPal API | Implemented PayPal Gateway workflow, state validations, and dynamic shopping carts. |
-| DRF E-Commerce API Ecosystem | DRF, Python, Serializers, ViewSets | Fully decoupled backend architecture optimized via Class-Based Views (CBVs). |
-| Django Enterprise Inventory Infrastructure | Django, SQL, Automated Calculations | Governed real-time database calculations for multi-tenant Stock In/Out cycles. |
-| Django Enterprise Workflow & Ticket Management System | Python, Django, UUID Security, Bootstrap | Driven by immutable workflow lifecycles and rigid RBAC against privilege escalation. |
-| Django Multi-User CMS & Secure Publishing Platform | Python, Django, Custom Auth, Tailwind | Built low-level Authentication & Authorization pipelines with robust XSS/CSRF protections. |
-| Python Event-Driven Ping Pong Game | Python, OOP, Event-Driven Programming, Turtle Graphics, Collision Detection | Developed an object-oriented Ping Pong game featuring event-driven input handling, collision detection, and real-time game state management. |
+### 🏆 Projects
+| Project Name | Primary Tech Stack | What It Does |
+|--------------|--------------------|--------------|
+| Django Full-Stack E-Commerce Platform | Django, Python, PostgreSQL, Bootstrap, JavaScript, PayPal API | Online store with a shopping cart, category filtering, search, and PayPal checkout. |
+| DRF E-Commerce API | DRF, Python, Serializers, ViewSets | REST API for the store, refactored from function-based views to class-based views and ViewSets. |
+| Django Inventory Management System | Python, Django, SQL, Bootstrap | Tracks stock in and out with automatic quantity updates. |
+| Django Ticket Management System | Python, Django, UUID, Bootstrap | Ticket lifecycle (Pending, Active, Resolved, Closed) with role-based access and UUID primary keys. |
+| Django Multi-User CMS | Python, Django, Custom Auth, Tailwind | Posts, categories, search, and pagination, with a manually written authentication flow and CSRF protection. |
+| Python Ping Pong Game | Python, OOP, Event-Driven Programming, Turtle Graphics, Collision Detection | Two-player Pong game with keyboard controls, collision detection, and score tracking. |
 
-### 🌟 Core Architectural Competencies
+### 🌟 What I Work With
 ```text
-✔ Scalable Backend Infrastructure (Django & DRF)
-✔ Advanced Relational Schema Design & Query Optimization
-✔ Secure Access Control Layers (RBAC & JWT Cryptographic Pipelines)
-✔ Safe Financial Integration & Automated Webhook Handling
-✔ Adherence to Clean Code, DRY, & Scalable Software Design
+✔ Web development with Django, Django REST Framework, and React
+✔ Relational database design
+✔ Authentication flows and Role-Based Access Control (RBAC)
+✔ PayPal checkout integration
+✔ Clean, modular code (DRY)
 ```
 
 
@@ -146,7 +147,7 @@ Kafr El-Sheikh University | 2022 - 2026
 
 ## <b>Thanks for visiting my profile! 😊</b>
 
-### <i>"Translating complex business requirements into robust, modular software architecture."</i>
+### <i>"Turning ideas into clean, working software."</i>
 
 </div>
 
@@ -160,5 +161,3 @@ Kafr El-Sheikh University | 2022 - 2026
 <br>
 
 Credit: [Muhamad Ammar](https://github.com/muhamad-ammar-dev)
-
-Last Edited on: 06/07/2026
